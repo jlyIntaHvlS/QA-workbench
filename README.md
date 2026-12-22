@@ -78,8 +78,6 @@ docker run -d -p 80:80 -v $(pwd)/workbench.json:/app/workbench.json:ro -v $(pwd)
 | `models` | 模型服务商数组：`name` / `baseURL` / `apiKey` / `models[]`，顺序 = 故障切换顺序 |
 | `apps` | 聊天应用：`name` / `desc` / `kind`（chat / reader）/ `kb`（是否挂知识库）/ `systemPrompt` / `modelChain` |
 
-⚠️ **`workbench.json` 含登录密码与各家 API Key，已在 .gitignore 排除，严禁提交到 GitHub。**
-首次启动服务会自动生成默认配置；之后也可在工作台「设置」页里改（保存即热生效）。
 
 ## API 一览
 
