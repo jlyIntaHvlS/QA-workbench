@@ -1,0 +1,10 @@
+{
+  "name": "shangbao-advisor",
+  "version": "1.0.0",
+  "description": "商保中心 · 智能顾问 — 移动端保险咨询 Web 应用（llm-wiki 知识库 + 保险推荐技能 + 商保专家人设）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18" }
+}

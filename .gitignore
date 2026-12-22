@@ -1,0 +1,23 @@
+# 真实配置（含登录密码与 API Key，严禁入库）
+workbench.json
+
+# 知识库索引（由 build_*.py 从 wiki/*.md 生成）
+wiki.json
+kb.json
+embeddings.json
+analysis.json
+audit.json
+product-links.json
+
+# 上传资料归档
+library/
+
+# 运行产物与本地文件
+node/
+node_modules/
+*.log
+srv.log
+tunnel.log
+*.zip
+*.tar.gz
+*.qr.png
